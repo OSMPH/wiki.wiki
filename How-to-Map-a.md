@@ -135,7 +135,7 @@
 |          |         |         |         |         |
 |--------- |---------|---------|---------|---------|
 | **POI** | **Alias** | **Basic Tags** | **Extended Tags** | **Note** |
-| Rice Field | Rice Paddy | `landuse=farmland`<br>`[crop=rice](https://wiki.openstreetmap.org/wiki/Tag:crop%3Drice)` | `[natural=wetland](https://wiki.openstreetmap.org/wiki/Tag:natural%3Dwetland)`<br>`wetland=flooded_crops` |---------|
+| Rice Field | Rice Paddy | `landuse=farmland`<br>[`crop=rice`](https://wiki.openstreetmap.org/wiki/Tag:crop%3Drice) | [`natural=wetland`](https://wiki.openstreetmap.org/wiki/Tag:natural%3Dwetland)<br>`wetland=flooded_crops` |---------|
 |--------- |---------|---------|---------|---------|
 
 ### <a name="S"></a>S
