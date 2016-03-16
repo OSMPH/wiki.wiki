@@ -58,6 +58,7 @@
 |          |         |         |         |         |
 |--------- |---------|---------|---------|---------|
 | **POI** | **Alias** | **Basic Tags** | **Extended Tags** | **Note** |
+|- | Gym | `leisure=fitness_centre` | | Commonly referred to as "gym", but more correctly called a fitness centre, and not "gym" meaning as in gymnasium. This includes big brands like Fitness First, etcetra, and smaller places where exercise machines or weights are made available to members or customers. |
 |--------- |---------|---------|---------|---------|
 
 ### <a name="H"></a>H
