@@ -44,8 +44,7 @@
 |          |         |         |         |         |
 |--------- |---------|---------|---------|---------|
 | **POI** | **Alias** | **Basic Tags** | **Extended Tags** | **Note** |
-|- | Evacuation Center | `evacuation_center=yes` | `amenity=social_facility`<br>`social_facility=shelter` | In the Philippines, schools are commonly used as evacuation shelters. There are some places where dedicated facilities are designated as official shelters, as such, use the extended tags to map these. |
-|--------- |---------|---------|---------|---------|
+|![Shelter](https://wiki.openstreetmap.org/w/images/thumb/1/1b/Shelter.svg/48px-Shelter.svg.png) | Evacuation Center | `evacuation_center=yes` | `amenity=social_facility`<br>`social_facility=shelter` | In the Philippines, schools are commonly used as evacuation shelters. There are some places where dedicated facilities are designated as official shelters, as such, use the extended tags to map these. |
 
 ### <a name="F"></a>F
 ***
@@ -60,7 +59,6 @@
 |--------- |---------|---------|---------|---------|
 | **POI** | **Alias** | **Basic Tags** | **Extended Tags** | **Note** |
 |- | Gym | `leisure=fitness_centre` | | Commonly referred to as "gym", but more correctly called a fitness centre, and not "gym" meaning as in gymnasium. This includes big brands like Fitness First, etcetra, and smaller places where exercise machines or weights are made available to members or customers. |
-|--------- |---------|---------|---------|---------|
 
 ### <a name="H"></a>H
 ***
