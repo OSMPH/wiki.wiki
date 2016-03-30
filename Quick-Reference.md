@@ -44,6 +44,7 @@
 |          |         |         |         |         |
 |--------- |---------|---------|---------|---------|
 | **POI** | **Alias** | **Basic Tags** | **Extended Tags** | **Note** |
+|- | Evacuation Center | `evacuation_center=yes` | `amenity=social_facility<br>social_facility=shelter` | In the Philippines, schools are commonly used as evacuation shelters. There are some places where dedicated facilities are designated as official shelters, as such, use the extended tags to map these. |
 |--------- |---------|---------|---------|---------|
 
 ### <a name="F"></a>F
